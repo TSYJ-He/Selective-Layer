@@ -1,8 +1,7 @@
-# TaLo (Task-Adaptive Layer Knockout)
+# Selective Layers(Skipping)
 
 ## Overview
 
-TaLo works by:
 1. Probing different layers of a VLM to identify those that have the most positive impact on task performance
 2. Evaluating the effectiveness of modifications to these layers
 3. Providing insights into model behavior and optimization opportunities
@@ -10,8 +9,8 @@ TaLo works by:
 ## Project Structure
 
 ```
-TaLo/
-├── talo/                    # Main TaLo package
+main/
+├── Layer/                   
 │   ├── __init__.py          # Package initialization
 │   ├── main.py              # Main entry point
 │   ├── subtask_extractor.py # Subtask extraction and sampling
@@ -21,7 +20,7 @@ TaLo/
 │   ├── final_evaluation.py  # Final performance evaluation
 │   └── utils.py             # Utility functions
 ├── VLMEvalKit/              # Vision-Language Model Evaluation Toolkit
-├── Run_TaLo.sh              # Script to run TaLo experiments
+├── Run.sh              # Script to run TaLo experiments
 ├── eval_Interfering_layer.sh # Script to reproduce task interfering layers experiments
 └── requirements.txt         # Project dependencies
 ```
